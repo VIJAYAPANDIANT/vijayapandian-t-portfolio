@@ -53,20 +53,23 @@ export const experienceData = [
     duration: "Jun 2026 – Jul 2026 · 2 mos",
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Remote",
+    githubUrl: "https://github.com/VIJAYAPANDIANT/smart-resume-builder",
     description:
-      "Completed a 6-week Gen AI & Cloud Computing internship through IBM SkillsBuild, in collaboration with BharatCares and in association with AICTE (All India Council for Technical Education). Gained hands-on training in generative AI concepts and cloud computing fundamentals as part of a structured, industry-aligned program.",
+      "Completed a 6-week Gen AI & Cloud Computing internship through IBM SkillsBuild, in collaboration with BharatCares and in association with AICTE (All India Council for Technical Education). Gained hands-on training in generative AI concepts and cloud computing fundamentals. Developed an AI-powered Resume Builder with a live preview, Google Gemini ATS scoring, PDF export, and cloud deployment on Vercel.",
     responsibilities: [
+      "Developed an AI-powered Resume Builder featuring real-time live preview editing, Google Gemini ATS scoring, PDF export, and cloud deployment on Vercel.",
       "Mastered generative AI foundations, prompt engineering architectures, and large language model capabilities via IBM SkillsBuild.",
       "Explored core cloud computing models (IaaS, PaaS, SaaS) and virtualized infrastructure environments.",
       "Participated in specialized technical sessions organized in collaboration with BharatCares and AICTE.",
       "Delivered real-world problem-solving modules demonstrating automated AI pipelines and cloud resource deployment."
     ],
-    technologies: ["Generative AI", "Cloud Computing", "IBM SkillsBuild", "AICTE", "Prompt Engineering"],
+    technologies: ["Generative AI", "Cloud Computing", "Google Gemini API", "React", "Node.js", "Express", "Vercel", "IBM SkillsBuild", "AICTE"],
     featuredProjects: [
       {
         name: "Smart Resume Builder with AI ATS Checker",
-        description: "Full-stack AI-powered Resume Builder & ATS Checker using Gemini 2.5 Flash, React, Express, and PostgreSQL.",
+        description: "Full-stack AI-powered Resume Builder & ATS Checker with live preview, Gemini 2.5 Flash ATS scoring, PDF export, and Vercel cloud deployment.",
         repoUrl: "https://github.com/VIJAYAPANDIANT/smart-resume-builder",
+        githubUrl: "https://github.com/VIJAYAPANDIANT/smart-resume-builder",
         liveUrl: "https://smart-resume-builder-a1ej.vercel.app/"
       }
     ]
