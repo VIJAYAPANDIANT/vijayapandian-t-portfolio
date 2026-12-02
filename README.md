@@ -158,7 +158,7 @@ flowchart TD
 
 | # | Organization | Role | Duration & Track | Key Engineering Deliverables & Verified Repositories |
 |---|---|---|---|---|
-| **01** | **ShadowFox** | Full Stack Developer Intern | 1 Nov 2026 – 30 Nov 2026 · Remote | • [sakthi-dental-clinic](https://github.com/VIJAYAPANDIANT/sakthi-dental-clinic) &nbsp;[Live App](https://sakthi-dental-clinic-dusky.vercel.app/) (Sakthi Dental Clinic Multi-Page Healthcare App — React 19, Tailwind CSS v4, Vite, Framer Motion) |
+| **01** | **ShadowFox** | Full Stack Developer Intern | Nov 2026 · Remote | • [sakthi-dental-clinic](https://github.com/VIJAYAPANDIANT/sakthi-dental-clinic) &nbsp;[Live App](https://sakthi-dental-clinic-dusky.vercel.app/) (Sakthi Dental Clinic Multi-Page Healthcare App — React 19, Tailwind CSS v4, Vite, Framer Motion) |
 | **02** | **Career Solutions** | Full Stack Developer Intern | Sep 2026 – Oct 2026 · Offline | • [rescue-link-offline-emergency-sos](https://github.com/VIJAYAPANDIANT/rescue-link-offline-emergency-sos) (Offline BLE Emergency Mesh SOS)<br>• [fsd-intern-task-and-project](https://github.com/VIJAYAPANDIANT/fsd-intern-task-and-project) (Smart Digital Museum & MediTrack) |
 | **03** | **BharatCares® × IBM SkillsBuild** | Gen AI & Cloud Computing Intern | Jun 2026 – Jul 2026 · Remote | • [smart-resume-builder](https://github.com/VIJAYAPANDIANT/smart-resume-builder) &nbsp;[Live App](https://smart-resume-builder-a1ej.vercel.app/) (AI ATS Resume Optimization Platform) |
 | **04** | **Elevate Labs** | SQL Developer Intern | Jan 2026 – Apr 2026 · Remote | • [sql-internship-portfolio](https://github.com/VIJAYAPANDIANT/sql-internship-portfolio) (Enterprise 3NF Schemas, Window Functions, 20 SQL Projects) |

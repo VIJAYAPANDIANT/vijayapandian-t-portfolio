@@ -15,7 +15,7 @@ export const experienceData = [
     company: "ShadowFox",
     role: "Full Stack Developer Intern",
     category: "fullstack",
-    duration: "1 Nov 2026 – 30 Nov 2026 · 1 mo",
+    duration: "Nov 2026 · 1 mo",
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Remote",
     githubUrl: "https://github.com/VIJAYAPANDIANT/sakthi-dental-clinic",
