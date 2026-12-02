@@ -11,6 +11,34 @@ export const experienceCategories = [
 
 export const experienceData = [
   {
+    id: "shadowfox-fullstack",
+    company: "ShadowFox",
+    role: "Full Stack Developer Intern",
+    category: "fullstack",
+    duration: "1 Nov 2026 – 30 Nov 2026 · 1 mo",
+    badge: "Internship",
+    location: "Chennai, Tamil Nadu, India · Remote",
+    githubUrl: "https://github.com/VIJAYAPANDIANT/sakthi-dental-clinic",
+    featuredProjects: [
+      {
+        name: "Sakthi Dental Clinic — Specialized Dental Care Web App",
+        repoUrl: "https://github.com/VIJAYAPANDIANT/sakthi-dental-clinic",
+        githubUrl: "https://github.com/VIJAYAPANDIANT/sakthi-dental-clinic",
+        liveUrl: "https://sakthi-dental-clinic-dusky.vercel.app/",
+        description: "Specialized multi-page dental care web application for Sakthi Dental Clinic in Hosur, Tamil Nadu. Built with React 19, React Router v7, Tailwind CSS v4, Vite, and Framer Motion featuring 15 categorized treatments, specialist profiles, interactive FAQ, Google Maps locator, and validated patient inquiry forms."
+      }
+    ],
+    description:
+      "Developed responsive web applications through structured Full Stack Development assignments at Beginner and Intermediate levels (1 November – 30 November 2026). Built a personal portfolio website with a validated contact form and engineered a multi-page website for Sakthi Dental Clinic based on a client brief using React 19, Tailwind CSS v4, Vite, Framer Motion, JavaScript, HTML, and CSS. Implemented reusable components, responsive layouts, form validation, and interactive user interfaces while gaining practical experience in frontend development, debugging, project development, and Git/GitHub workflows.",
+    responsibilities: [
+      "Developed the specialized multi-page Sakthi Dental Clinic web application in Hosur, Tamil Nadu based on a client brief using React 19, Tailwind CSS v4, Vite, and Framer Motion.",
+      "Implemented 15 categorized dental treatment workflows, clinical specialist profiles, an interactive FAQ accordion, Google Maps clinic integration, and validated patient inquiry forms.",
+      "Completed structured Beginner and Intermediate Full Stack Development assignments, including a responsive personal portfolio website with client-side contact form validation.",
+      "Built reusable, accessible UI components with semantic HTML5, responsive CSS layouts, cross-device debugging, and disciplined Git/GitHub version control workflows."
+    ],
+    technologies: ["React 19", "JavaScript", "Tailwind CSS v4", "Vite", "Framer Motion", "HTML5 & CSS3", "Form Validation", "Responsive Design", "Debugging", "Git & GitHub"]
+  },
+  {
     id: "career-solutions",
     company: "Career Solutions",
     role: "Full Stack Developer Intern",

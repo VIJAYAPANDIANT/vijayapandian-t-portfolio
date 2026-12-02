@@ -17,7 +17,7 @@ import { experienceData, experienceCategories } from '../data/experience';
 
 export default function Experience() {
   const [selectedCategory, setSelectedCategory] = useState('all');
-  const [activeId, setActiveId] = useState(experienceData[0]?.id || 'career-solutions');
+  const [activeId, setActiveId] = useState(experienceData[0]?.id || 'shadowfox-fullstack');
   const [viewMode, setViewMode] = useState('workspace'); // 'workspace' | 'grid'
   const [expandedMobileId, setExpandedMobileId] = useState(null);
 
@@ -543,7 +543,7 @@ export default function Experience() {
                   }}
                 >
                   <div className="exp-grid-card-top">
-                    <div className="exp-grid-num">0{idx + 1}</div>
+                    <div className="exp-grid-num">{String(idx + 1).padStart(2, '0')}</div>
                     <span
                       className="timeline-badge"
                       style={{ ...getBadgeStyle(exp.badge), fontSize: '0.72rem', padding: '2px 8px' }}
@@ -686,7 +686,7 @@ export default function Experience() {
             </div>
             <div>
               <div style={{ fontWeight: 600, color: 'var(--text-primary)', fontSize: '0.95rem' }}>
-                8+ Industry Roles & Technical Internships Completed
+                9+ Industry Roles & Technical Internships Completed
               </div>
               <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
                 Demonstrated real-world experience across Generative AI, Java / Spring Boot, React, and Relational Database Systems.
