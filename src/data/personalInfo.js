@@ -20,7 +20,7 @@ export const personalInfo = {
     "I have hands-on experience across 9+ internships, building full-stack and AI-driven projects using Java, Spring Boot, React, Python, and modern web technologies. I'm also exploring Generative AI, cloud technologies, and scalable backend development."
   ],
   stats: [
-    { value: "450+", label: "DSA Problems Solved", sub: "LeetCode, CodeChef & GFG" },
+    { value: "500+", label: "DSA Problems Solved", sub: "LeetCode, CodeChef & GFG" },
     { value: "7+", label: "Projects", sub: "Full-Stack & AI" },
     { value: "20+", label: "Hackathons", sub: "Competitions & Ideathons" },
     { value: "9+", label: "Internships & Exp", sub: "Industry Work" },

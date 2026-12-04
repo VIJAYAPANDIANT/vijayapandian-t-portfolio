@@ -4,7 +4,7 @@
 export const achievementsData = [
   {
     id: "dsa",
-    title: "450+ DSA Problems Solved",
+    title: "500+ DSA Problems Solved",
     subtitle: "Algorithmic Mastery",
     icon: "Binary",
     description:

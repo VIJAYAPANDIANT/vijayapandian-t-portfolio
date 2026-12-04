@@ -139,8 +139,8 @@
     <rect x="160" y="-12" width="120" height="25" rx="6" fill="#0f172a" fill-opacity="0.8" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.35" />
     <text x="220" y="5" text-anchor="middle" fill="#7dd3fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, sans-serif" font-size="11" font-weight="600">🗄️ SQL &amp; MongoDB</text>
 
-    <!-- Tech Item: 450+ DSA -->
+    <!-- Tech Item: 500+ DSA -->
     <rect x="295" y="-12" width="115" height="25" rx="6" fill="#0f172a" fill-opacity="0.8" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.35" />
-    <text x="352.5" y="5" text-anchor="middle" fill="#fcd34d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, sans-serif" font-size="11" font-weight="600">🎯 450+ DSA Solved</text>
+    <text x="352.5" y="5" text-anchor="middle" fill="#fcd34d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, sans-serif" font-size="11" font-weight="600">🎯 500+ DSA Solved</text>
   </g>
 </svg>

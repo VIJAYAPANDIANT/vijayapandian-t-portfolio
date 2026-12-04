@@ -234,7 +234,7 @@ flowchart TD
 ## 🏆 Competitive Coding & Milestone Metrics
 
 <p align="left">
-  <img src="https://img.shields.io/badge/DSA_Problems_Solved-450+-38bdf8?style=for-the-badge&logo=codeforces&logoColor=white" alt="450+ DSA Problems" />
+  <img src="https://img.shields.io/badge/DSA_Problems_Solved-500+-38bdf8?style=for-the-badge&logo=codeforces&logoColor=white" alt="500+ DSA Problems" />
   &nbsp;
   <img src="https://img.shields.io/badge/GeeksforGeeks_Rank-%235_in_Institute-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="Rank #5 GfG" />
   &nbsp;
@@ -243,7 +243,7 @@ flowchart TD
   <img src="https://img.shields.io/badge/Active_Streak-150+_Days-f59e0b?style=for-the-badge&logo=fire&logoColor=white" alt="150+ Day Streak" />
 </p>
 
-* **450+ Data Structures & Algorithms Problems**: Mastered across LeetCode, CodeChef, and GeeksforGeeks covering Binary Trees, Dynamic Programming, Graphs, Disjoint Sets, and Recursion.
+* **500+ Data Structures & Algorithms Problems**: Mastered across LeetCode, CodeChef, and GeeksforGeeks covering Binary Trees, Dynamic Programming, Graphs, Disjoint Sets, and Recursion.
 * **Rank #5 in Institute on GeeksforGeeks**: Ranked top 5 out of thousands of participating students at SRM Easwari Engineering College.
 * **2000+ Contributions & 150+ Day Coding Streak**: Consistent daily engineering across full-stack applications, open-source repositories, and backend microservices.
 * **20+ Inter-College Hackathons**: Prototyped and defended production-ready systems before industry juries under 24–48 hour constraints.
