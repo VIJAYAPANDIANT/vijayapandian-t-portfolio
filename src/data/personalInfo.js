@@ -39,5 +39,5 @@ export const personalInfo = {
     whatsapp: "https://wa.me/918610554060",
     phone: "+91 8610554060"
   },
-  resumePath: "https://drive.google.com/file/d/10a4hRhKhG9I_VOeHNyssMPDaDEJdsBsJ/view?usp=sharing"
+  resumePath: "https://drive.google.com/file/d/1lROnQ_JwbtgpKl0Ozz9yuO4nzDhOSLic/view?usp=drive_link"
 };

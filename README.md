@@ -57,7 +57,7 @@
 <p align="center">
   <a href="https://vijayapandian-t-portfolio.vercel.app"><strong>🌐 Explore Live Portfolio</strong></a> •
   <a href="https://vj-achievement-universe.vercel.app/"><strong>🌌 VJ Achievement Universe</strong></a> •
-  <a href="https://drive.google.com/file/d/10a4hRhKhG9I_VOeHNyssMPDaDEJdsBsJ/view?usp=sharing"><strong>📄 View Official Resume PDF</strong></a> •
+  <a href="https://drive.google.com/file/d/1lROnQ_JwbtgpKl0Ozz9yuO4nzDhOSLic/view?usp=drive_link"><strong>📄 View Official Resume PDF</strong></a> •
   <a href="https://github.com/VIJAYAPANDIANT"><strong>💻 GitHub Profile</strong></a> •
   <a href="https://www.linkedin.com/in/vijayapandian-t/"><strong>💼 LinkedIn</strong></a>
 </p>
