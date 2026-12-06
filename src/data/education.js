@@ -19,7 +19,7 @@ export const educationData = {
     "Database Management Systems (DBMS)",
     "Operating Systems (OS)",
     "Computer Networks (CN)",
-    "Full Stack Development (MERN)"
+    "Compiler Design (CD)"
   ],
   honors: [
     "Dean's Merit List for Academic Performance",
