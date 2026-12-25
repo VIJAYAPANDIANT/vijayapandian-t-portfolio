@@ -269,58 +269,58 @@ export default function Experience() {
                   </div>
                 </div>
 
-                {/* Quick Switch & Certificate Controls */}
-                <div className="exp-stage-controls">
-                  <div className="exp-nav-arrows">
-                    <button
-                      type="button"
-                      className="exp-arrow-btn"
-                      onClick={handlePrev}
-                      disabled={activeIndex === 0}
-                      aria-label="Previous experience"
-                      title="Previous experience"
-                    >
-                      <ChevronLeft size={18} />
-                    </button>
-                    <span className="exp-nav-counter">
-                      {String(activeIndex + 1).padStart(2, '0')} / {String(filteredExperiences.length).padStart(2, '0')}
-                    </span>
-                    <button
-                      type="button"
-                      className="exp-arrow-btn"
-                      onClick={handleNext}
-                      disabled={activeIndex === filteredExperiences.length - 1}
-                      aria-label="Next experience"
-                      title="Next experience"
-                    >
-                      <ChevronRight size={18} />
-                    </button>
-                  </div>
-
-                  {activeExp.certificate?.image && (
-                    <button
-                      type="button"
-                      className="exp-cert-btn"
-                      onClick={() => setActiveCertExp(activeExp)}
-                      aria-label={`View certificate for ${activeExp.role} at ${activeExp.company}`}
-                    >
-                      <Award size={14} />
-                      <span>Certificate</span>
-                    </button>
-                  )}
+                {/* Quick Switch Arrows */}
+                <div className="exp-nav-arrows">
+                  <button
+                    type="button"
+                    className="exp-arrow-btn"
+                    onClick={handlePrev}
+                    disabled={activeIndex === 0}
+                    aria-label="Previous experience"
+                    title="Previous experience"
+                  >
+                    <ChevronLeft size={18} />
+                  </button>
+                  <span className="exp-nav-counter">
+                    {String(activeIndex + 1).padStart(2, '0')} / {String(filteredExperiences.length).padStart(2, '0')}
+                  </span>
+                  <button
+                    type="button"
+                    className="exp-arrow-btn"
+                    onClick={handleNext}
+                    disabled={activeIndex === filteredExperiences.length - 1}
+                    aria-label="Next experience"
+                    title="Next experience"
+                  >
+                    <ChevronRight size={18} />
+                  </button>
                 </div>
               </div>
 
-              {/* Meta Tags Row */}
+              {/* Meta Tags & Certificate Row */}
               <div className="exp-stage-meta">
-                <span className="exp-meta-item">
-                  <Calendar size={14} style={{ color: 'var(--accent-sky)' }} />
-                  <span>{activeExp.duration}</span>
-                </span>
-                <span className="exp-meta-item">
-                  <MapPin size={14} style={{ color: 'var(--accent-emerald)' }} />
-                  <span>{activeExp.location}</span>
-                </span>
+                <div className="exp-stage-meta-items">
+                  <span className="exp-meta-item">
+                    <Calendar size={14} style={{ color: 'var(--accent-sky)' }} />
+                    <span>{activeExp.duration}</span>
+                  </span>
+                  <span className="exp-meta-item">
+                    <MapPin size={14} style={{ color: 'var(--accent-emerald)' }} />
+                    <span>{activeExp.location}</span>
+                  </span>
+                </div>
+
+                {activeExp.certificate?.image && (
+                  <button
+                    type="button"
+                    className="exp-cert-btn"
+                    onClick={() => setActiveCertExp(activeExp)}
+                    aria-label={`View certificate for ${activeExp.role} at ${activeExp.company}`}
+                  >
+                    <Award size={14} />
+                    <span>Certificate</span>
+                  </button>
+                )}
               </div>
 
               {/* Executive Summary */}
