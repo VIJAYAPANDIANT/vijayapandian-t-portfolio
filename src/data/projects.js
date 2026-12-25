@@ -68,7 +68,7 @@ export const projectsData = [
   },
   {
     id: "ai-test-case-agent",
-    title: "TestGen AI - Test Generation Agent",
+    title: "Test Generation Agent",
     tagline: "Autonomous AI Multi-Framework Test Suite Generator",
     shortDescription:
       "An autonomous AI test engineering agent powered by Google Gemini API that analyzes source code, API schemas, and functional specifications to instantly generate copy-paste ready unit, integration, edge-case, and vulnerability test suites across Jest, PyTest, Mocha, Playwright, and Cypress.",
