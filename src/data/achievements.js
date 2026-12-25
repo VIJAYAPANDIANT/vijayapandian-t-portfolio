@@ -8,8 +8,8 @@ export const achievementsData = [
     subtitle: "Algorithmic Mastery",
     icon: "Binary",
     description:
-      "Ranked #5 in Institute on GeeksforGeeks. Demonstrated strong problem-solving skills across LeetCode, CodeChef, and GfG covering trees, DP, graphs, and algorithms.",
-    badge: "Rank #5 GfG"
+      "Ranked #3 in Institute on GeeksforGeeks. Demonstrated strong problem-solving skills across LeetCode, CodeChef, and GfG covering trees, DP, graphs, and algorithms.",
+    badge: "Rank #3 GfG"
   },
   {
     id: "hackathons",
