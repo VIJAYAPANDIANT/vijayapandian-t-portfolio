@@ -16,7 +16,7 @@ const round = (v, precision = 3) => parseFloat(v.toFixed(precision));
 const adjust = (v, fMin, fMax, tMin, tMax) => round(tMin + ((tMax - tMin) * (v - fMin)) / (fMax - fMin));
 
 const ProfileCardComponent = ({
-  avatarUrl = '/assets/images/vijayapandian-avatar.png',
+  avatarUrl = '/assets/images/vijayapandian-avatar.png?v=20261225',
   iconUrl = '/assets/images/iconpattern.svg',
   grainUrl = '',
   innerGradient,
