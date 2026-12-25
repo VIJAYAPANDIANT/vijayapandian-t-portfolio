@@ -11,15 +11,18 @@ import {
   LayoutGrid,
   Building2,
   ExternalLink,
-  Github
+  Github,
+  Award
 } from 'lucide-react';
 import { experienceData, experienceCategories } from '../data/experience';
+import CertificateModal from './CertificateModal';
 
 export default function Experience() {
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [activeId, setActiveId] = useState(experienceData[0]?.id || 'shadowfox-fullstack');
   const [viewMode, setViewMode] = useState('workspace'); // 'workspace' | 'grid'
   const [expandedMobileId, setExpandedMobileId] = useState(null);
+  const [activeCertExp, setActiveCertExp] = useState(null);
 
   const [isMobile, setIsMobile] = useState(() => {
     if (typeof window !== 'undefined') {
@@ -266,31 +269,45 @@ export default function Experience() {
                   </div>
                 </div>
 
-                {/* Quick Switch Controls */}
-                <div className="exp-nav-arrows">
-                  <button
-                    type="button"
-                    className="exp-arrow-btn"
-                    onClick={handlePrev}
-                    disabled={activeIndex === 0}
-                    aria-label="Previous experience"
-                    title="Previous experience"
-                  >
-                    <ChevronLeft size={18} />
-                  </button>
-                  <span className="exp-nav-counter">
-                    {String(activeIndex + 1).padStart(2, '0')} / {String(filteredExperiences.length).padStart(2, '0')}
-                  </span>
-                  <button
-                    type="button"
-                    className="exp-arrow-btn"
-                    onClick={handleNext}
-                    disabled={activeIndex === filteredExperiences.length - 1}
-                    aria-label="Next experience"
-                    title="Next experience"
-                  >
-                    <ChevronRight size={18} />
-                  </button>
+                {/* Quick Switch & Certificate Controls */}
+                <div className="exp-stage-controls">
+                  <div className="exp-nav-arrows">
+                    <button
+                      type="button"
+                      className="exp-arrow-btn"
+                      onClick={handlePrev}
+                      disabled={activeIndex === 0}
+                      aria-label="Previous experience"
+                      title="Previous experience"
+                    >
+                      <ChevronLeft size={18} />
+                    </button>
+                    <span className="exp-nav-counter">
+                      {String(activeIndex + 1).padStart(2, '0')} / {String(filteredExperiences.length).padStart(2, '0')}
+                    </span>
+                    <button
+                      type="button"
+                      className="exp-arrow-btn"
+                      onClick={handleNext}
+                      disabled={activeIndex === filteredExperiences.length - 1}
+                      aria-label="Next experience"
+                      title="Next experience"
+                    >
+                      <ChevronRight size={18} />
+                    </button>
+                  </div>
+
+                  {activeExp.certificate?.image && (
+                    <button
+                      type="button"
+                      className="exp-cert-btn"
+                      onClick={() => setActiveCertExp(activeExp)}
+                      aria-label={`View certificate for ${activeExp.role} at ${activeExp.company}`}
+                    >
+                      <Award size={14} />
+                      <span>Certificate</span>
+                    </button>
+                  )}
                 </div>
               </div>
 
@@ -646,6 +663,22 @@ export default function Experience() {
                           </div>
                         </div>
                       )}
+                      {exp.certificate?.image && (
+                        <div style={{ borderTop: '1px solid var(--border-subtle)', paddingTop: '10px', display: 'flex', justifyContent: 'flex-start' }}>
+                          <button
+                            type="button"
+                            className="exp-cert-btn"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              setActiveCertExp(exp);
+                            }}
+                            aria-label={`View certificate for ${exp.role} at ${exp.company}`}
+                          >
+                            <Award size={14} />
+                            <span>View Certificate</span>
+                          </button>
+                        </div>
+                      )}
                     </div>
                   )}
 
@@ -664,13 +697,29 @@ export default function Experience() {
 
                   <div className="exp-grid-footer">
                     <span>{isExpandedMobile ? 'Show Less' : 'View Details'}</span>
-                    {!isExpandedMobile && (exp.githubUrl || exp.featuredProjects?.length > 0) && (
-                      <span style={{ marginLeft: 'auto', marginRight: '6px', display: 'inline-flex', alignItems: 'center', gap: '4px', opacity: 0.85, color: 'var(--accent-sky)' }}>
-                        <Github size={12} />
-                        <span style={{ fontSize: '0.72rem' }}>Repo</span>
-                      </span>
-                    )}
-                    <ChevronRight size={14} style={{ transform: isExpandedMobile ? 'rotate(90deg)' : 'none', transition: 'transform 0.2s ease' }} />
+                    <div style={{ marginLeft: 'auto', display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
+                      {!isExpandedMobile && exp.certificate?.image && (
+                        <button
+                          type="button"
+                          className="exp-grid-cert-pill"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setActiveCertExp(exp);
+                          }}
+                          aria-label={`View certificate for ${exp.role} at ${exp.company}`}
+                        >
+                          <Award size={12} />
+                          <span>Certificate</span>
+                        </button>
+                      )}
+                      {!isExpandedMobile && (exp.githubUrl || exp.featuredProjects?.length > 0) && (
+                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '4px', opacity: 0.85, color: 'var(--accent-sky)' }}>
+                          <Github size={12} />
+                          <span style={{ fontSize: '0.72rem' }}>Repo</span>
+                        </span>
+                      )}
+                      <ChevronRight size={14} style={{ transform: isExpandedMobile ? 'rotate(90deg)' : 'none', transition: 'transform 0.2s ease' }} />
+                    </div>
                   </div>
                 </div>
               );
@@ -695,6 +744,14 @@ export default function Experience() {
           </div>
         </div>
       </div>
+
+      {/* Certificate Lightbox Modal */}
+      {activeCertExp && (
+        <CertificateModal
+          experience={activeCertExp}
+          onClose={() => setActiveCertExp(null)}
+        />
+      )}
     </section>
   );
 }

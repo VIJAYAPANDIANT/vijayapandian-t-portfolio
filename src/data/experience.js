@@ -82,6 +82,12 @@ export const experienceData = [
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Remote",
     githubUrl: "https://github.com/VIJAYAPANDIANT/smart-resume-builder",
+    certificate: {
+      image: "/assets/certificates/bharatcares_ibm_genai_cloud_internship.png",
+      issuer: "BharatCares & IBM SkillsBuild (AICTE)",
+      issueDate: "Jul 2026",
+      credentialId: "BHIBMAC11277"
+    },
     description:
       "Completed a 6-week Gen AI & Cloud Computing internship through IBM SkillsBuild, in collaboration with BharatCares and in association with AICTE (All India Council for Technical Education). Gained hands-on training in generative AI concepts and cloud computing fundamentals. Developed an AI-powered Resume Builder with a live preview, Google Gemini ATS scoring, PDF export, and cloud deployment on Vercel.",
     responsibilities: [
@@ -111,6 +117,11 @@ export const experienceData = [
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Remote",
     githubUrl: "https://github.com/VIJAYAPANDIANT/sql-internship-portfolio",
+    certificate: {
+      image: "/assets/certificates/elevate_labs_sql_internship.png",
+      issuer: "Elevate Labs",
+      issueDate: "Apr 2026"
+    },
     repoName: "sql-internship-portfolio",
     repoDescription: "Interactive Database Engineering & SQL Internship Portfolio showcasing 20 database system projects with syntax-highlighted SQL script explorer and terminal query simulator.",
     featuredProjects: [
@@ -140,6 +151,11 @@ export const experienceData = [
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Hybrid",
     githubUrl: "https://github.com/VIJAYAPANDIANT/smart-waste-mapping-platform",
+    certificate: {
+      image: "/assets/certificates/1m1b_green_internship.png",
+      issuer: "1M1B Green Skills Academy & AICTE",
+      issueDate: "Mar 2026"
+    },
     featuredProjects: [
       {
         name: "Smart Waste Mapping Platform",
@@ -167,6 +183,12 @@ export const experienceData = [
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Remote",
     githubUrl: "https://github.com/VIJAYAPANDIANT/ecowise-pro",
+    certificate: {
+      image: "/assets/certificates/ibm_1m1b_ai_sustainability_internship.png",
+      issuer: "1M1B, AICTE & IBM SkillsBuild",
+      issueDate: "Feb 2026",
+      credentialId: "INTERNSHIP_17630914316916a3e755254"
+    },
     featuredProjects: [
       {
         name: "EcoWise Pro++ — Explainable AI Sustainability System",
@@ -194,6 +216,12 @@ export const experienceData = [
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Remote",
     githubUrl: "https://github.com/VIJAYAPANDIANT/student-management-system-java",
+    certificate: {
+      image: "/assets/certificates/codec_java_internship.png",
+      issuer: "Codec Technologies Pvt. Ltd. (AICTE & ICAC)",
+      issueDate: "Feb 2026",
+      credentialId: "CORPORATE6759d549ce59e1733940555"
+    },
     featuredProjects: [
       {
         name: "Student Management System — Java CRUD Suite",
@@ -225,6 +253,12 @@ export const experienceData = [
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Remote",
     githubUrl: "https://github.com/VIJAYAPANDIANT/food-delivery-system",
+    certificate: {
+      image: "/assets/certificates/codec_uiux_internship.png",
+      issuer: "Codec Technologies Pvt. Ltd. (AICTE & ICAC)",
+      issueDate: "Feb 2026",
+      credentialId: "CORPORATE8752d549ce59e1733940555"
+    },
     featuredProjects: [
       {
         name: "QuickEats — Food Delivery Dashboard",
@@ -256,6 +290,12 @@ export const experienceData = [
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Remote",
     githubUrl: "https://github.com/VIJAYAPANDIANT/cognifyz",
+    certificate: {
+      image: "/assets/certificates/cognifyz_java_internship.png",
+      issuer: "Cognifyz Technologies",
+      issueDate: "Sep 2025",
+      credentialId: "CTI/A1/C208788"
+    },
     featuredProjects: [
       {
         name: "Cognifyz Java Development Internship Suite",
@@ -283,6 +323,12 @@ export const experienceData = [
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Remote",
     githubUrl: "https://github.com/VIJAYAPANDIANT/event-poll",
+    certificate: {
+      image: "/assets/certificates/zero2site_internship.jpg",
+      issuer: "Zero2site",
+      issueDate: "Jun 2025",
+      credentialId: "Z2S-CLOUD-2025"
+    },
     featuredProjects: [
       {
         name: "VoteSync (Event Poll)",
