@@ -8,6 +8,7 @@ export const skillCategories = [
   "Backend",
   "Database",
   "AI",
+  "Cloud",
   "Tools"
 ];
 
@@ -39,11 +40,16 @@ export const skillsData = [
   { name: "SQL Server", category: "Database", icon: "Database", level: "Intermediate", proficiency: 80 },
   { name: "SQLite", category: "Database", icon: "HardDrive", level: "Intermediate", proficiency: 80 },
   { name: "MongoDB", category: "Database", icon: "Layers", level: "Advanced", proficiency: 84 },
+  { name: "Supabase", category: "Database", icon: "Database", level: "Intermediate", proficiency: 82 },
 
   // AI
   { name: "Generative AI", category: "AI", icon: "Sparkles", level: "Advanced", proficiency: 85 },
   { name: "Gemini API", category: "AI", icon: "Bot", level: "Advanced", proficiency: 88 },
   { name: "AI Application Development", category: "AI", icon: "BrainCircuit", level: "Advanced", proficiency: 86 },
+
+  // Cloud
+  { name: "AWS", category: "Cloud", icon: "Cloud", level: "Intermediate", proficiency: 78 },
+  { name: "Vercel", category: "Cloud", icon: "Triangle", level: "Advanced", proficiency: 90 },
 
   // Tools
   { name: "Git", category: "Tools", icon: "GitBranch", level: "Advanced", proficiency: 90 },

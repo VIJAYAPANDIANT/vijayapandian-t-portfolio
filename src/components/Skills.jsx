@@ -25,7 +25,10 @@ import {
   GitLabIcon,
   TailwindIcon,
   BootstrapIcon,
-  SQLiteIcon
+  SQLiteIcon,
+  SupabaseIcon,
+  AwsIcon,
+  VercelIcon
 } from './BrandIcons';
 import { skillCategories, skillsData } from '../data/skills';
 
@@ -57,11 +60,16 @@ const skillIconMap = {
   'SQL Server': Database,
   'SQLite': SQLiteIcon,
   'MongoDB': MongodbIcon,
+  'Supabase': SupabaseIcon,
 
   // AI
   'Generative AI': OpenAiIcon,
   'Gemini API': GeminiIcon,
   'AI Application Development': AiDevIcon,
+
+  // Cloud
+  'AWS': AwsIcon,
+  'Vercel': VercelIcon,
 
   // Tools
   'Git': GitIcon,
@@ -141,7 +149,7 @@ export default function Skills() {
           </div>
           <h2 className="section-title">Technical Skills</h2>
           <p className="section-subtitle">
-            Curated toolkit of languages, frameworks, databases, and AI tooling applied across production projects and hackathons.
+            Curated toolkit of languages, frameworks, databases, cloud platforms, and AI tooling applied across production projects and hackathons.
           </p>
         </div>
 

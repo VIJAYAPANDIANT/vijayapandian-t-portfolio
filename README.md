@@ -199,7 +199,9 @@ flowchart TD
   │                      │ Bootstrap, Responsive Web Design                       │
   │ Backend Architecture │ Spring Boot, Node.js, Express.js, RESTful APIs,        │
   │                      │ JWT Authentication, Microservices                      │
-  │ Database Systems     │ MySQL, PostgreSQL, SQL Server, SQLite, MongoDB         │
+  │ Database Systems     │ MySQL, PostgreSQL, Supabase, SQL Server, SQLite,       │
+  │                      │ MongoDB                                                │
+  │ Cloud & Deployment   │ AWS, Vercel                                            │
   │ AI & Data Science    │ Generative AI, Google Gemini API, Prompt Engineering,  │
   │                      │ AI Application Development, Scikit-Learn               │
   │ Developer Tooling    │ Git, GitHub, GitLab, Postman, VS Code, Figma, Vite 5   │
