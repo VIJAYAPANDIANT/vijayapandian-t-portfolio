@@ -2458,6 +2458,17 @@ button {
   gap: 20px;
 }
 
+.contact-action-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: nowrap;
+}
+
+.contact-send-btn {
+  min-width: 160px;
+}
+
 .form-group {
   display: flex;
   flex-direction: column;
@@ -2766,6 +2777,18 @@ button {
   .services-cta-banner .btn {
     width: 100%;
   }
+
+  .contact-action-row {
+    gap: 10px;
+  }
+
+  .contact-action-row .btn {
+    min-width: 0;
+    padding: 10px 14px;
+    font-size: 0.875rem;
+    gap: 6px;
+    flex: 0 1 auto;
+  }
 }
 
 /* Ultra Small Mobile (320px to 375px) */
@@ -2797,6 +2820,19 @@ button {
 
   .timeline-company {
     font-size: 1.05rem;
+  }
+
+  .contact-form-card {
+    padding: 20px 16px;
+  }
+
+  .contact-action-row {
+    gap: 8px;
+  }
+
+  .contact-action-row .btn {
+    padding: 10px 12px;
+    font-size: 0.82rem;
   }
 }
 

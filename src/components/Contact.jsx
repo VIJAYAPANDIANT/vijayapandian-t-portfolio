@@ -371,12 +371,11 @@ export default function Contact() {
                 </div>
 
                 {/* Action Row */}
-                <div style={{ display: 'flex', alignItems: 'center', gap: '14px', flexWrap: 'wrap' }}>
+                <div className="contact-action-row">
                   <button
                     type="button"
                     onClick={handleSubmit}
-                    className="btn btn-primary"
-                    style={{ minWidth: '160px' }}
+                    className="btn btn-primary contact-send-btn"
                     aria-label="Send message directly to WhatsApp"
                   >
                     <span>Send Message</span>
@@ -385,7 +384,7 @@ export default function Contact() {
 
                   <a
                     href={`mailto:${personalInfo.socialLinks.email}`}
-                    className="btn btn-secondary"
+                    className="btn btn-secondary contact-email-btn"
                     aria-label="Open native email client"
                   >
                     <Mail size={16} />
