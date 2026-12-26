@@ -879,7 +879,7 @@ button {
   position: relative;
   overflow: hidden;
   height: 100%;
-  min-width: 50px;
+  min-width: clamp(34px, 3.5vw, 44px);
   outline: none;
   border: 1px solid rgba(255, 255, 255, 0.07);
   background: #090e1a;

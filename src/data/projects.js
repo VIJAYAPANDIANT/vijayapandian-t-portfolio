@@ -91,6 +91,41 @@ export const projectsData = [
     ]
   },
   {
+    id: "decisionlens-ai",
+    title: "DecisionLens AI",
+    tagline: "Decision Intelligence Platform",
+    shortDescription:
+      "An AI-powered decision intelligence platform that transforms raw business datasets into verified insights, interactive dashboards, and actionable recommendations. Combines deterministic Pandas/NumPy computation with Google Gemini AI for accurate, explainable business intelligence.",
+    categories: ["AI", "Full Stack"],
+    technologies: [
+      "React 18",
+      "FastAPI",
+      "Python",
+      "Pandas & NumPy",
+      "Google Gemini 1.5",
+      "Recharts",
+      "Tailwind CSS",
+      "Vite",
+      "Vercel",
+      "Render"
+    ],
+    image: "/assets/images/decisionlens-ai.svg",
+    githubUrl: "https://github.com/VIJAYAPANDIANT/decisionlens-ai",
+    liveUrl: "https://decisionlens-ai-phi.vercel.app",
+    problem:
+      "Business leaders spend extensive time manually calculating KPIs and spotting trends across raw CSV spreadsheets, while asking standard LLMs to compute metrics directly often leads to hallucinated numbers and unreliable aggregations.",
+    solution:
+      "Enforced a strict architectural boundary between math and explanation ('Math is for calculation. AI is for explanation.'): a Python FastAPI backend powered by Pandas and NumPy processes CSV datasets entirely in-memory to compute mathematically verified KPIs and deterministic insights, grounding Google Gemini AI strictly on verified JSON context for zero-hallucination natural language Q&A.",
+    keyFeatures: [
+      "Built interactive business dashboards using React, Vite, Tailwind CSS, and Recharts to visualize KPIs, revenue trends, and regional/category performance metrics",
+      "Developed a FastAPI backend with Pandas and NumPy for deterministic in-memory CSV processing, exact Revenue/Orders/AOV calculations, and rule-based insight generation",
+      "Integrated Google Gemini API for natural language business queries grounded strictly in verified dataset context to minimize AI-generated numerical errors",
+      "Implemented a transparent Evidence Panel tracing every insight to exact row calculations alongside a deterministic What-If Scenario Simulator",
+      "Added side-by-side Dataset Comparison to visually evaluate period-over-period or regional performance differences",
+      "Designed privacy-focused in-memory CSV processing with zero raw data persistence, deployed across Vercel (frontend) and Render (backend)"
+    ]
+  },
+  {
     id: "placement-portal-application",
     title: "Placement Portal Application",
     tagline: "Enterprise Campus Recruitment & AI Resume Screening Platform",
