@@ -735,7 +735,7 @@ export default function Experience() {
             </div>
             <div>
               <div style={{ fontWeight: 600, color: 'var(--text-primary)', fontSize: '0.95rem' }}>
-                9+ Industry Roles & Technical Internships Completed
+                10 Industry Roles & Technical Internships Completed
               </div>
               <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)' }}>
                 Demonstrated real-world experience across Generative AI, Java / Spring Boot, React, and Relational Database Systems.
