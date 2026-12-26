@@ -110,7 +110,7 @@ export default function CertificateModal({ experience, onClose }) {
           </a>
 
           <a
-            href={certificate.image}
+            href={certificate.pdf || certificate.image}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-primary"

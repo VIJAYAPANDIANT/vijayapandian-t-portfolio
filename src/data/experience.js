@@ -19,6 +19,11 @@ export const experienceData = [
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Remote",
     githubUrl: "https://github.com/VIJAYAPANDIANT/sakthi-dental-clinic",
+    certificate: {
+      image: "/assets/certificates/shadowfox_fullstack_internship.jpg",
+      issuer: "ShadowFox",
+      issueDate: "Nov 2026"
+    },
     featuredProjects: [
       {
         name: "Sakthi Dental Clinic — Specialized Dental Care Web App",
@@ -47,6 +52,11 @@ export const experienceData = [
     badge: "Internship",
     location: "Chennai, Tamil Nadu, India · Offline",
     githubUrl: "https://github.com/VIJAYAPANDIANT/rescue-link-offline-emergency-sos",
+    certificate: {
+      image: "/assets/certificates/career_solutions_fullstack_internship.jpg",
+      issuer: "Career Solutions",
+      issueDate: "Oct 2026"
+    },
     featuredProjects: [
       {
         name: "rescue-link-offline-emergency-sos",
@@ -84,6 +94,7 @@ export const experienceData = [
     githubUrl: "https://github.com/VIJAYAPANDIANT/smart-resume-builder",
     certificate: {
       image: "/assets/certificates/bharatcares_ibm_genai_cloud_internship.png",
+      pdf: "/assets/certificates/bharatcares_ibm_genai_cloud_internship.pdf",
       issuer: "BharatCares & IBM SkillsBuild (AICTE)",
       issueDate: "Jul 2026",
       credentialId: "BHIBMAC11277"
@@ -119,6 +130,7 @@ export const experienceData = [
     githubUrl: "https://github.com/VIJAYAPANDIANT/sql-internship-portfolio",
     certificate: {
       image: "/assets/certificates/elevate_labs_sql_internship.png",
+      pdf: "/assets/certificates/elevate_labs_sql_internship.pdf",
       issuer: "Elevate Labs",
       issueDate: "Apr 2026"
     },
@@ -218,6 +230,7 @@ export const experienceData = [
     githubUrl: "https://github.com/VIJAYAPANDIANT/student-management-system-java",
     certificate: {
       image: "/assets/certificates/codec_java_internship.png",
+      pdf: "/assets/certificates/codec_java_internship.pdf",
       issuer: "Codec Technologies Pvt. Ltd. (AICTE & ICAC)",
       issueDate: "Feb 2026",
       credentialId: "CORPORATE6759d549ce59e1733940555"
