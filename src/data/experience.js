@@ -165,7 +165,8 @@ export const experienceData = [
     githubUrl: "https://github.com/VIJAYAPANDIANT/smart-waste-mapping-platform",
     certificate: {
       image: "/assets/certificates/1m1b_green_internship.png",
-      issuer: "1M1B Green Skills Academy & AICTE",
+      pdf: "/assets/certificates/1m1b_green_internship.pdf",
+      issuer: "1M1B Green Skills Academy (AICTE & Salesforce)",
       issueDate: "Mar 2026"
     },
     featuredProjects: [
@@ -197,6 +198,7 @@ export const experienceData = [
     githubUrl: "https://github.com/VIJAYAPANDIANT/ecowise-pro",
     certificate: {
       image: "/assets/certificates/ibm_1m1b_ai_sustainability_internship.png",
+      pdf: "/assets/certificates/ibm_1m1b_ai_sustainability_internship.pdf",
       issuer: "1M1B, AICTE & IBM SkillsBuild",
       issueDate: "Feb 2026",
       credentialId: "INTERNSHIP_17630914316916a3e755254"
@@ -268,9 +270,10 @@ export const experienceData = [
     githubUrl: "https://github.com/VIJAYAPANDIANT/food-delivery-system",
     certificate: {
       image: "/assets/certificates/codec_uiux_internship.png",
+      pdf: "/assets/certificates/codec_uiux_internship.pdf",
       issuer: "Codec Technologies Pvt. Ltd. (AICTE & ICAC)",
       issueDate: "Feb 2026",
-      credentialId: "CORPORATE8752d549ce59e1733940555"
+      credentialId: "CORPORATE6759d549ce59e1733940555"
     },
     featuredProjects: [
       {
@@ -305,6 +308,7 @@ export const experienceData = [
     githubUrl: "https://github.com/VIJAYAPANDIANT/cognifyz",
     certificate: {
       image: "/assets/certificates/cognifyz_java_internship.png",
+      pdf: "/assets/certificates/cognifyz_java_internship.pdf",
       issuer: "Cognifyz Technologies",
       issueDate: "Sep 2025",
       credentialId: "CTI/A1/C208788"
