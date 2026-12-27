@@ -74,7 +74,7 @@ export const projectsData = [
       "An autonomous AI test engineering agent powered by Google Gemini API that analyzes source code, API schemas, and functional specifications to instantly generate copy-paste ready unit, integration, edge-case, and vulnerability test suites across Jest, PyTest, Mocha, Playwright, and Cypress.",
     categories: ["AI", "Full Stack"],
     technologies: ["Google Gemini AI", "Next.js 15", "React 19", "TypeScript", "Node.js", "Express", "Tailwind CSS", "Vercel"],
-    image: "/assets/images/ai-test-case-agent.svg",
+    image: "/assets/images/ai-test-case-agent.svg?v=2",
     githubUrl: "https://github.com/VIJAYAPANDIANT/ai-test-case-generation-agent",
     liveUrl: "https://ai-test-case-generation-agent.vercel.app",
     problem:
@@ -109,7 +109,7 @@ export const projectsData = [
       "Vercel",
       "Render"
     ],
-    image: "/assets/images/decisionlens-ai.svg",
+    image: "/assets/images/decisionlens-ai.svg?v=2",
     githubUrl: "https://github.com/VIJAYAPANDIANT/decisionlens-ai",
     liveUrl: "https://decisionlens-ai-phi.vercel.app",
     problem:
@@ -133,7 +133,7 @@ export const projectsData = [
       "A comprehensive, decoupled full-stack platform streamlining campus placements with automated CGPA/Branch filtering, Groq AI ATS resume parsing, and multi-role workflows.",
     categories: ["Full Stack", "AI"],
     technologies: ["Flask", "Python", "React", "Groq AI (LLaMA-3.3)", "SQLAlchemy ORM", "Redis", "Celery", "JWT Auth"],
-    image: "/assets/images/placement-portal.svg",
+    image: "/assets/images/placement-portal.svg?v=2",
     githubUrl: "https://github.com/VIJAYAPANDIANT/placement-portal-application",
     liveUrl: "https://github.com/VIJAYAPANDIANT/placement-portal-application",
     problem:
@@ -181,7 +181,7 @@ export const projectsData = [
       "A cutting-edge, full-stack examination platform with integrated AI proctoring, multi-language real-time code compiler, RabbitMQ concurrent submission queues, and automated anti-cheat violation tracking.",
     categories: ["Full Stack", "AI"],
     technologies: ["Spring Boot", "React", "Docker", "RabbitMQ", "Redis", "MySQL", "WebSocket", "Vite"],
-    image: "/assets/images/online-examination.svg",
+    image: "/assets/images/online-examination.svg?v=2",
     githubUrl: "https://github.com/VIJAYAPANDIANT/online-examination-system",
     liveUrl: "https://online-examination-system-m6sf.vercel.app/",
     problem:
@@ -205,7 +205,7 @@ export const projectsData = [
       "A community-driven, gamified full-stack platform combining React, Node.js, MongoDB GeoJSON indexing, and a Python Flask AI microservice (Random Forest) for real-time waste hotspot mapping, risk prediction, and truck route optimization.",
     categories: ["AI", "Full Stack"],
     technologies: ["React", "Node.js", "Express", "MongoDB (GeoJSON)", "Python (Flask)", "Scikit-Learn", "Socket.io", "Leaflet"],
-    image: "/assets/images/smart-waste-mapping.svg",
+    image: "/assets/images/smart-waste-mapping.svg?v=2",
     githubUrl: "https://github.com/VIJAYAPANDIANT/ai-powered-smart-waste-mapping-platform",
     liveUrl: "https://ai-powered-smart-waste-mapping-plat.vercel.app/",
     problem:
@@ -252,7 +252,7 @@ export const projectsData = [
       "A sleek, responsive single-page weather analytics dashboard engineered with Vanilla JavaScript, HTML5, and CSS3. Features real-time Open-Meteo API integrations, dynamic weather atmospheric gradient theming, 24-hour hourly timelines, 7-day daily trends, and unit conversion.",
     categories: ["Frontend"],
     technologies: ["JavaScript (ES6+)", "HTML5", "CSS3 (Glassmorphism)", "Open-Meteo REST APIs", "DOM Manipulation"],
-    image: "/assets/images/weather-dashboard.svg",
+    image: "/assets/images/weather-dashboard.svg?v=2",
     githubUrl: "https://github.com/VIJAYAPANDIANT/premium-weather-dashboard",
     liveUrl: "https://weather-app-lemon-nine-29.vercel.app/",
     problem:

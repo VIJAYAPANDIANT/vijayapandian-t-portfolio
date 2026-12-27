@@ -24,10 +24,10 @@
   <!-- Gemini AI Reasoning Status Bar -->
   <rect x="76" y="98" width="203" height="36" rx="6" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
   <circle cx="90" cy="116" r="4" fill="#38bdf8"/>
-  <text x="100" y="115" fill="#38bdf8" font-family="sans-serif" font-size="9.5" font-weight="bold">Gemini AI Reasoning</text>
-  <text x="100" y="126" fill="#94a3b8" font-family="sans-serif" font-size="7.5">Synthesizing Edge &amp; Security Tests</text>
-  <rect x="220" y="106" width="52" height="20" rx="4" fill="#0284c7" opacity="0.3"/>
-  <text x="246" y="120" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">100% DONE</text>
+  <text x="100" y="114" fill="#38bdf8" font-family="sans-serif" font-size="9.5" font-weight="bold">Gemini AI Reasoning</text>
+  <text x="100" y="127" fill="#94a3b8" font-family="sans-serif" font-size="7.5">Edge &amp; Security Test Suite</text>
+  <rect x="220" y="104" width="52" height="17" rx="4" fill="#0284c7" opacity="0.35"/>
+  <text x="246" y="115.5" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="bold" text-anchor="middle">100% DONE</text>
 
   <!-- Generated Code Output Card (Jest / PyTest / Playwright) -->
   <rect x="76" y="144" width="203" height="102" rx="6" fill="#090e1a" stroke="#1e293b" stroke-width="1"/>
@@ -35,15 +35,11 @@
   <text x="86" y="158" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="bold">auth.test.ts (Jest / Supertest)</text>
   <circle cx="268" cy="154" r="3" fill="#10b981"/>
 
-  <text x="86" y="178" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="7.8" font-weight="bold">describe</text>
-  <text x="131" y="178" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="7.8">('POST /register', () => {</text>
+  <text x="86" y="178" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="7.8"><tspan font-weight="bold">describe</tspan><tspan fill="#cbd5e1">('POST /register', () => {</tspan></text>
 
-  <text x="95" y="194" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="7.8" font-weight="bold">test</text>
-  <text x="118" y="194" fill="#facc15" font-family="'JetBrains Mono', monospace" font-size="7.8">('enforces SQLi &amp; XSS safe',</text>
+  <text x="95" y="194" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="7.8"><tspan font-weight="bold">test</tspan><tspan fill="#facc15">('enforces SQLi &amp; XSS safe',</tspan></text>
 
-  <text x="104" y="210" fill="#f43f5e" font-family="'JetBrains Mono', monospace" font-size="7.8">expect</text>
-  <text x="136" y="210" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="7.8">(res.status).</text>
-  <text x="193" y="210" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="7.8">toBe(400);</text>
+  <text x="104" y="210" fill="#f43f5e" font-family="'JetBrains Mono', monospace" font-size="7.8">expect<tspan fill="#cbd5e1">(res.status).</tspan><tspan fill="#34d399">toBe(400);</tspan></text>
 
   <text x="95" y="226" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="7.8">// Boundary check: empty body</text>
   <text x="86" y="240" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="7.8">});</text>
