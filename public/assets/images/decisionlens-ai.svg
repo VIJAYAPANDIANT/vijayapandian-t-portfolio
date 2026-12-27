@@ -60,8 +60,8 @@
 
   <!-- What-If Simulator Bar -->
   <rect x="70" y="232" width="214" height="28" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="0.9"/>
-  <text x="80" y="249" fill="#e2e8f0" font-family="'JetBrains Mono', monospace" font-size="8">What-If (+10%):</text>
-  <text x="165" y="249" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="bold">+$14.3K (Deterministic)</text>
+  <text x="79" y="249" fill="#e2e8f0" font-family="'JetBrains Mono', monospace" font-size="7.5">What-If (+10%):</text>
+  <text x="158" y="249" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="7.5" font-weight="bold">+$14.3K (Deterministic)</text>
 
   <!-- Tech Tags -->
   <rect x="70" y="268" width="66" height="22" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="0.8"/>

@@ -24,10 +24,10 @@
   <!-- Top Status: AI Proctoring Active & Timer -->
   <rect x="76" y="98" width="203" height="36" rx="6" fill="#1e293b" stroke="#8b5cf6" stroke-width="1"/>
   <circle cx="90" cy="116" r="4" fill="#10b981"/>
-  <text x="100" y="115" fill="#c4b5fd" font-family="sans-serif" font-size="9.5" font-weight="bold">AI Proctoring Guard</text>
-  <text x="100" y="126" fill="#94a3b8" font-family="sans-serif" font-size="7.5">Tab &amp; Window Integrity: 0/3 Flags</text>
-  <rect x="220" y="106" width="52" height="20" rx="4" fill="#6366f1" opacity="0.3"/>
-  <text x="246" y="120" fill="#a78bfa" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">45:20</text>
+  <text x="100" y="114" fill="#c4b5fd" font-family="sans-serif" font-size="9.5" font-weight="bold">AI Proctoring Guard</text>
+  <text x="100" y="127" fill="#94a3b8" font-family="sans-serif" font-size="7.5">Tab Integrity: 0/3 Flags</text>
+  <rect x="224" y="102" width="48" height="17" rx="4" fill="#6366f1" opacity="0.3"/>
+  <text x="248" y="114" fill="#a78bfa" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="bold" text-anchor="middle">45:20</text>
 
   <!-- Live Multi-Language Compiler Code Box -->
   <rect x="76" y="144" width="203" height="102" rx="6" fill="#090e1a" stroke="#1e293b" stroke-width="1"/>
@@ -43,8 +43,7 @@
   <text x="195" y="194" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="8.5">{</text>
 
   <text x="106" y="210" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="8.5">// RabbitMQ submission</text>
-  <text x="106" y="226" fill="#f43f5e" font-family="'JetBrains Mono', monospace" font-size="8.5">return new int</text>
-  <text x="180" y="226" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="8.5">[]{ 1, 0 };</text>
+  <text x="106" y="226" fill="#f43f5e" font-family="'JetBrains Mono', monospace" font-size="8"><tspan font-weight="bold">return new int</tspan><tspan fill="#cbd5e1">[]{ 1, 0 };</tspan></text>
 
   <text x="86" y="240" fill="#f8fafc" font-family="'JetBrains Mono', monospace" font-size="8.5">}</text>
 

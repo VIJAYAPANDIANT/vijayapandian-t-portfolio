@@ -34,25 +34,25 @@
   <circle cx="255" cy="145" r="5" fill="#ef4444"/>
 
   <!-- Map overlay badge -->
-  <rect x="84" y="104" width="92" height="18" rx="4" fill="#0f172a" opacity="0.9"/>
-  <text x="130" y="116" fill="#34d399" font-family="sans-serif" font-size="8" font-weight="bold" text-anchor="middle">Route Optimized • -28% Fuel</text>
+  <rect x="82" y="103" width="128" height="18" rx="4" fill="#0f172a" opacity="0.92"/>
+  <text x="146" y="115" fill="#34d399" font-family="sans-serif" font-size="7.8" font-weight="bold" text-anchor="middle">Route Optimized • -28% Fuel</text>
 
   <!-- AI Prediction Card: Random Forest -->
   <rect x="76" y="202" width="203" height="46" rx="6" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
-  <text x="86" y="218" fill="#34d399" font-family="sans-serif" font-size="9.5" font-weight="bold">AI Volume &amp; Risk Inference</text>
-  <text x="86" y="232" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="8.5">Est: 3.4 Tons • High Priority</text>
-  <rect x="228" y="210" width="42" height="20" rx="4" fill="#047857" opacity="0.4"/>
-  <text x="249" y="224" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="bold" text-anchor="middle">ML-RF</text>
+  <text x="85" y="219" fill="#34d399" font-family="sans-serif" font-size="9.2" font-weight="bold">AI Volume &amp; Risk Model</text>
+  <text x="85" y="236" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="7.8">Est: 3.4 Tons • High Priority</text>
+  <rect x="228" y="207" width="44" height="17" rx="4" fill="#047857" opacity="0.45"/>
+  <text x="250" y="218.5" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="8.2" font-weight="bold" text-anchor="middle">ML-RF</text>
 
   <!-- Tags under left window -->
   <rect x="76" y="258" width="62" height="20" rx="4" fill="#0f172a" stroke="#10b981" stroke-width="0.8"/>
-  <text x="107" y="272" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">GeoJSON</text>
+  <text x="107" y="271" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="bold" text-anchor="middle">GeoJSON</text>
 
   <rect x="144" y="258" width="62" height="20" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="0.8"/>
-  <text x="175" y="272" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">Socket.io</text>
+  <text x="175" y="271" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="bold" text-anchor="middle">Socket.io</text>
 
   <rect x="212" y="258" width="67" height="20" rx="4" fill="#0f172a" stroke="#f59e0b" stroke-width="0.8"/>
-  <text x="245.5" y="272" fill="#fbbf24" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="bold" text-anchor="middle">Eco Points</text>
+  <text x="245.5" y="271" fill="#fbbf24" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="bold" text-anchor="middle">Eco Points</text>
 
   <!-- Right: Featured Hub Card -->
   <rect x="310" y="55" width="230" height="250" rx="10" fill="#111827" stroke="#374151" stroke-width="1.5"/>

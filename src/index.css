@@ -1176,6 +1176,7 @@ button {
 }
 
 .project-card {
+  min-width: 0;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -1185,7 +1186,8 @@ button {
 
 .project-image-container {
   width: 100%;
-  height: 200px;
+  aspect-ratio: 5 / 3;
+  height: auto;
   background: #090e1a;
   position: relative;
   overflow: hidden;
