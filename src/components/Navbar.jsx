@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { FileText, Github, Linkedin, Menu, X, ArrowUpRight } from 'lucide-react';
+import { FileText, Github, Linkedin, Menu, X, ArrowUpRight, Sun, Moon } from 'lucide-react';
 import { personalInfo } from '../data/personalInfo';
 
 const navItems = [
@@ -14,7 +14,7 @@ const navItems = [
   { label: 'Contact', href: '#contact' },
 ];
 
-export default function Navbar() {
+export default function Navbar({ theme = 'dark', onToggleTheme }) {
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -143,6 +143,17 @@ export default function Navbar() {
           >
             <Linkedin size={18} />
           </a>
+
+          <button
+            type="button"
+            className="btn-icon theme-toggle-btn"
+            onClick={onToggleTheme}
+            aria-label={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+            title={theme === 'dark' ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+            aria-pressed={theme === 'light'}
+          >
+            {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
+          </button>
 
           {/* Mobile Menu Toggle Button */}
           <button

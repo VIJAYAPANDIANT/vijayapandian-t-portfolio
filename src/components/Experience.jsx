@@ -372,6 +372,7 @@ export default function Experience() {
                       activeExp.featuredProjects.map((proj, pIdx) => (
                         <div
                           key={pIdx}
+                          className="exp-deliverable-card"
                           style={{
                             display: 'flex',
                             alignItems: 'center',
@@ -379,8 +380,6 @@ export default function Experience() {
                             gap: '14px',
                             padding: '14px 18px',
                             borderRadius: 'var(--radius-lg)',
-                            background: 'linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(15, 23, 42, 0.75))',
-                            border: '1px solid rgba(56, 189, 248, 0.3)',
                             flexWrap: 'wrap'
                           }}
                         >
@@ -457,7 +456,7 @@ export default function Experience() {
                                   borderRadius: 'var(--radius-full)',
                                   background: 'linear-gradient(135deg, rgba(56, 189, 248, 0.9), rgba(37, 99, 235, 0.9))',
                                   border: '1px solid rgba(56, 189, 248, 0.6)',
-                                  color: '#0b1120',
+                                  color: '#ffffff',
                                   whiteSpace: 'nowrap',
                                   textDecoration: 'none',
                                   transition: 'all 0.2s ease'
@@ -472,6 +471,7 @@ export default function Experience() {
                       ))
                     ) : (
                       <div
+                        className="exp-deliverable-card"
                         style={{
                           display: 'flex',
                           alignItems: 'center',
@@ -479,8 +479,6 @@ export default function Experience() {
                           gap: '14px',
                           padding: '14px 18px',
                           borderRadius: 'var(--radius-lg)',
-                          background: 'linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(15, 23, 42, 0.75))',
-                          border: '1px solid rgba(56, 189, 248, 0.3)',
                           flexWrap: 'wrap'
                         }}
                       >
