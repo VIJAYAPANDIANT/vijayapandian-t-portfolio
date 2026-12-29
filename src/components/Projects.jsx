@@ -126,9 +126,9 @@ export default function Projects() {
             defaultIndex={Math.min(2, Math.max(0, portfolioAccordionItems.length - 1))}
             expandRatio={0.52}
             trigger="hover"
-            accentColor="#ffffff"
-            overlayColor="#060010"
-            textColor="#ffffff"
+            accentColor="var(--accordion-accent)"
+            overlayColor="var(--accordion-overlay)"
+            textColor="var(--accordion-title)"
             grayscale
             showLabels
             duration={0.6}
