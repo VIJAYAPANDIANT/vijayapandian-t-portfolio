@@ -12,9 +12,11 @@ import {
   Building2,
   ExternalLink,
   Github,
-  Award
+  Award,
+  HeartHandshake,
+  GraduationCap
 } from 'lucide-react';
-import { experienceData, experienceCategories } from '../data/experience';
+import { experienceData, experienceCategories, volunteeringData } from '../data/experience';
 import CertificateModal from './CertificateModal';
 
 export default function Experience() {
@@ -724,6 +726,77 @@ export default function Experience() {
                 </div>
               );
             })}
+          </div>
+        )}
+
+        {/* Volunteering Subsection */}
+        {volunteeringData.length > 0 && (
+          <div className="exp-volunteering-section">
+            <div className="exp-volunteering-header">
+              <div className="exp-volunteering-title-group">
+                <div className="exp-volunteering-icon">
+                  <HeartHandshake size={18} style={{ color: 'var(--accent-emerald)' }} />
+                </div>
+                <div>
+                  <h3 className="exp-volunteering-heading">Volunteering</h3>
+                  <p className="exp-volunteering-sub">Community leadership &amp; campus initiatives</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="exp-volunteering-grid">
+              {volunteeringData.map((vol) => (
+                <article key={vol.id} className="exp-volunteering-card glass-card">
+                  <div className="exp-volunteering-top">
+                    <div style={{ minWidth: 0 }}>
+                      <div className="exp-stage-role-row">
+                        <h4 className="exp-volunteering-role">{vol.role}</h4>
+                        <span
+                          className="timeline-badge"
+                          style={{ ...getBadgeStyle('current'), fontSize: '0.74rem', padding: '2px 10px' }}
+                        >
+                          {vol.badge}
+                        </span>
+                      </div>
+                      <div className="exp-stage-company" style={{ fontSize: '0.98rem' }}>
+                        <Building2 size={15} style={{ color: 'var(--accent-sky)' }} />
+                        <span>{vol.organization}</span>
+                      </div>
+                    </div>
+
+                    {vol.cause && (
+                      <span className="exp-volunteering-cause">
+                        <GraduationCap size={13} />
+                        <span>{vol.cause}</span>
+                      </span>
+                    )}
+                  </div>
+
+                  <div className="exp-volunteering-meta">
+                    <span className="exp-meta-item">
+                      <Calendar size={14} style={{ color: 'var(--accent-sky)' }} />
+                      <span>{vol.duration}</span>
+                    </span>
+                    <span className="exp-meta-item">
+                      <MapPin size={14} style={{ color: 'var(--accent-emerald)' }} />
+                      <span>{vol.location}</span>
+                    </span>
+                  </div>
+
+                  <p className="exp-volunteering-desc">{vol.description}</p>
+
+                  {vol.highlights && vol.highlights.length > 0 && (
+                    <div className="project-tech-chips" style={{ marginBottom: 0 }}>
+                      {vol.highlights.map((item) => (
+                        <span key={item} className="tech-chip">
+                          {item}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </article>
+              ))}
+            </div>
           </div>
         )}
 

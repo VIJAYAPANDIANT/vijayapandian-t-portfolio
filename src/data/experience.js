@@ -371,3 +371,24 @@ export const experienceData = [
     technologies: ["JavaScript", "Cloud Development", "Firebase", "Realtime Database", "Cloud Deployment"]
   }
 ];
+
+export const volunteeringData = [
+  {
+    id: "campuscrew-ambassador",
+    role: "Campus Ambassador",
+    organization: "CampusCrew",
+    cause: "Education",
+    duration: "Dec 2026 – Present · 1 mo",
+    location: "SRM Easwari Engineering College, Chennai",
+    badge: "Volunteering",
+    description:
+      "Selected as a CampusCrew Ambassador representing SRM Easwari Engineering College, Chennai. Actively promoting student engagement, sharing opportunities, building connections, and contributing to the CampusCrew student community while developing leadership, communication, and networking skills.",
+    highlights: [
+      "Student Engagement",
+      "Community Building",
+      "Leadership",
+      "Communication",
+      "Networking"
+    ]
+  }
+];
